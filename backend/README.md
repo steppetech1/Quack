@@ -1,10 +1,8 @@
 # Quack backend
 
 Event log, projector, log dispatcher and job queue, LLM gateway on the Responses API, compute
-client, FastAPI application. Contracts: `documentation/Спецификация Фаз 1-2 контракты и схемы.md`
-and `documentation/ТЗ Фаза 3 (единое).md`. Decisions: [PHASE1_NOTES.md](PHASE1_NOTES.md),
-[PHASE2_STREAM2_NOTES.md](PHASE2_STREAM2_NOTES.md), [PHASE3_NOTES.md](PHASE3_NOTES.md); output
-contracts of the model roles: [PROMPT_CONTRACTS.md](PROMPT_CONTRACTS.md).
+client, FastAPI application. Output contracts of the model roles:
+[PROMPT_CONTRACTS.md](PROMPT_CONTRACTS.md).
 
 ## Checks
 
